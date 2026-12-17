@@ -1,0 +1,707 @@
+{
+  "slug": "62-providence-pike",
+  "template": "lease",
+  "status": "For Lease",
+  "type": "Retail / Commercial Space",
+  "address": {
+    "street": "62 Providence Pike",
+    "city": "Putnam",
+    "state": "CT",
+    "zip": "06260",
+    "stateName": "Connecticut"
+  },
+  "hero": {
+    "photo": "p054",
+    "spotlight": [
+      0.551,
+      0.154,
+      0.757,
+      0.911
+    ],
+    "focusX": 0.654,
+    "focusY": 0.53,
+    "layered": {
+      "photo": "p044",
+      "cutout": "img/p044-front.webp"
+    }
+  },
+  "price": {
+    "rate": "$18",
+    "unit": "/SF/year",
+    "basis": "NNN",
+    "was": "$20/SF/year"
+  },
+  "terms": [
+    [
+      "Lease rate",
+      "$18/SF/year NNN"
+    ],
+    [
+      "Previously",
+      "$20/SF/year"
+    ],
+    [
+      "Suite D",
+      "Available now"
+    ],
+    [
+      "Suite I",
+      "Available July 2027"
+    ],
+    [
+      "Parking",
+      "On-site"
+    ],
+    [
+      "Access",
+      "Providence Pike and I-395"
+    ]
+  ],
+  "summary": [
+    "SR Commercial Realty presents retail and commercial leasing opportunities at 62 Providence Pike in Putnam, Connecticut. Located within a newly renovated plaza, the property offers storefront visibility, on-site parking, and convenient access to I-395.",
+    "Two suites are offered at $18/SF/year NNN, reduced from $20/SF/year. Suite D is available now, while Suite I is available July 2027.",
+    "The offering provides options for businesses seeking an immediate location or planning a future move within an established commercial corridor."
+  ],
+  "highlights": [
+    [
+      "Reduced lease rate",
+      "Now offered at $18/SF/year NNN, previously $20/SF/year."
+    ],
+    [
+      "Two leasing opportunities",
+      "Suite D and Suite I."
+    ],
+    [
+      "Flexible timing",
+      "Suite D is available now. Suite I is available July 2027."
+    ],
+    [
+      "Newly renovated plaza",
+      "Updated surroundings within an established commercial setting."
+    ],
+    [
+      "Storefront presence",
+      "Glass frontage provides visibility for customer-facing businesses."
+    ],
+    [
+      "Convenient access",
+      "On-site parking and access to Providence Pike and I-395."
+    ]
+  ],
+  "exterior": [
+    "p002",
+    "p014",
+    "p008",
+    "p011"
+  ],
+  "storefront": {
+    "photo": "p008",
+    "callouts": [
+      {
+        "title": "Newly renovated plaza",
+        "text": "Updated surroundings within an established commercial setting.",
+        "at": [
+          0.31,
+          0.37
+        ],
+        "label": [
+          0.035,
+          0.07
+        ]
+      },
+      {
+        "title": "Storefront presence",
+        "text": "Glass frontage provides visibility for customer-facing businesses.",
+        "at": [
+          0.5,
+          0.47
+        ],
+        "label": [
+          0.56,
+          0.07
+        ]
+      },
+      {
+        "title": "On-site parking",
+        "text": "On-site parking and access to Providence Pike and I-395.",
+        "at": [
+          0.42,
+          0.63
+        ],
+        "label": [
+          0.035,
+          0.76
+        ]
+      }
+    ],
+    "more": [
+      "p002",
+      "p005",
+      "p014",
+      "p011"
+    ]
+  },
+  "space": {
+    "intro": "Explore two leasing opportunities with different occupancy timelines. Suite D accommodates businesses seeking space now, while Suite I provides an option for businesses preparing for a July 2027 move.",
+    "suites": [
+      {
+        "name": "Suite D",
+        "available": "Now",
+        "rate": "$18/SF/year NNN",
+        "at": 0,
+        "size": "±1,700 SF"
+      },
+      {
+        "name": "Suite I",
+        "available": "July 2027",
+        "rate": "$18/SF/year NNN",
+        "at": 1
+      }
+    ],
+    "timeline": [
+      "Today",
+      "July 2027"
+    ],
+    "interior": [
+      "p023",
+      "p026",
+      "p029",
+      "p017",
+      "p020",
+      "p032",
+      "p035",
+      "p038",
+      "p041"
+    ],
+    "note": "Suite D size: SR Suite D flyer and MLS #73573319. Suite I size is not stated in SR’s material."
+  },
+  "location": {
+    "center": [
+      41.92682,
+      -71.8762
+    ],
+    "text": "Position your business within Putnam’s Providence Pike commercial corridor, with convenient access to I-395 and an established mix of shopping, dining, and service destinations.",
+    "neighborsText": "The surrounding retail area includes Stop & Shop, Dollar Tree, Anytime Fitness, Wendy’s, and KFC.",
+    "neighbors": [
+      {
+        "name": "Stop & Shop",
+        "at": [
+          41.927381,
+          -71.877341
+        ]
+      },
+      {
+        "name": "Dollar Tree",
+        "at": [
+          41.926972,
+          -71.876618
+        ]
+      },
+      {
+        "name": "Anytime Fitness",
+        "at": [
+          41.926682,
+          -71.876177
+        ]
+      },
+      {
+        "name": "KFC",
+        "at": [
+          41.926024,
+          -71.876585
+        ]
+      },
+      {
+        "name": "Wendy’s",
+        "at": [
+          41.925426,
+          -71.876488
+        ]
+      }
+    ],
+    "access": {
+      "label": "I-395",
+      "at": [
+        41.92477,
+        -71.88328
+      ],
+      "route": "route-i395.json",
+      "exit": "Exit 47"
+    },
+    "map": {
+      "bbox": [
+        41.9195,
+        -71.8925,
+        41.933,
+        -71.8665
+      ],
+      "view": [
+        290,
+        160,
+        660,
+        462
+      ],
+      "tag": {
+        "dx": 140,
+        "dy": -78
+      },
+      "labels": [
+        {
+          "text": "PROVIDENCE PIKE",
+          "x": 468,
+          "y": 458,
+          "angle": -5.8
+        },
+        {
+          "text": "I-395",
+          "x": 389,
+          "y": 300,
+          "shield": true
+        }
+      ]
+    },
+    "region": {
+      "bbox": [
+        41.28,
+        -73.0,
+        42.62,
+        -70.9
+      ],
+      "view": [
+        90,
+        110,
+        880,
+        616
+      ],
+      "states": [
+        "CT",
+        "RI",
+        "MA",
+        "NH",
+        "NY"
+      ],
+      "labels": [
+        {
+          "text": "CONNECTICUT",
+          "at": [
+            41.56,
+            -72.62
+          ]
+        },
+        {
+          "text": "RHODE ISLAND",
+          "at": [
+            41.56,
+            -71.62
+          ]
+        },
+        {
+          "text": "MASSACHUSETTS",
+          "at": [
+            42.43,
+            -72.3
+          ]
+        }
+      ],
+      "cities": [
+        {
+          "name": "Worcester",
+          "at": [
+            42.2626,
+            -71.8023
+          ]
+        },
+        {
+          "name": "Providence",
+          "at": [
+            41.824,
+            -71.4128
+          ],
+          "place": "lb"
+        },
+        {
+          "name": "Hartford",
+          "at": [
+            41.7658,
+            -72.6734
+          ]
+        },
+        {
+          "name": "Boston",
+          "at": [
+            42.3601,
+            -71.0589
+          ]
+        }
+      ],
+      "frame": [
+        40,
+        90,
+        1000,
+        700
+      ]
+    },
+    "aerials": [
+      "p043",
+      "p048",
+      "p044",
+      "p053"
+    ],
+    "note": "Map and drive distance from OpenStreetMap data and OSRM routing. Positions and distances are approximate.",
+    "interstate": [
+      {
+        "big": "I-395",
+        "sub": "Exit 47",
+        "text": "Access via US 44 / Providence Pike"
+      },
+      {
+        "big": "US 44",
+        "sub": "Providence Pike",
+        "text": "Established Putnam retail corridor"
+      }
+    ],
+    "driveNote": "Drive distances and times: OSRM routing on OpenStreetMap data, fetched 2026-12-01, without traffic. Miles rounded to whole miles, minutes to the nearest 5. State outlines: U.S. Census Bureau.",
+    "mapNote": "Street map from OpenStreetMap data (© OpenStreetMap contributors). Positions, the route to I-395 and the subject location marker are approximate."
+  },
+  "demographics": {
+    "rings": [
+      3,
+      5,
+      10
+    ],
+    "town": {
+      "name": "Putnam town",
+      "state": "CT",
+      "label": "Putnam, CT"
+    }
+  },
+  "about": {
+    "text": [
+      "SR Commercial Realty was established in 2017 to disrupt the commercial real estate industry. Our detailed approach focuses on responsiveness, communication with our clients, and unique marketing with each property.",
+      "In 2024, SR Commercial closed $30,980,561 in deals."
+    ],
+    "people": [
+      {
+        "name": "Danielle Aldrich",
+        "title": "Commercial Real Estate Advisor",
+        "role": "Contact for this offering",
+        "phone": "(617) 429-9046",
+        "email": "daldrich@srcommercialre.com"
+      },
+      {
+        "name": "Jeremy Casey, SIOR",
+        "title": "Founder and Principal Broker",
+        "phone": "(413) 459-4535",
+        "photo": "people/jeremy-casey.webp"
+      }
+    ]
+  },
+  "photos": {
+    "Aerial": [
+      "p054",
+      "p044",
+      "p043",
+      "p048",
+      "p053",
+      "p047",
+      "p049",
+      "p050",
+      "p051",
+      "p052",
+      "p055",
+      "p056"
+    ],
+    "Exterior": [
+      "p002",
+      "p005",
+      "p008",
+      "p011",
+      "p014"
+    ],
+    "Interior": [
+      "p023",
+      "p026",
+      "p029",
+      "p017",
+      "p020",
+      "p032",
+      "p035",
+      "p038",
+      "p041"
+    ]
+  },
+  "gallery": [
+    "p054",
+    "p044",
+    "p043",
+    "p048",
+    "p053",
+    "p047",
+    "p049",
+    "p050",
+    "p051",
+    "p052",
+    "p055",
+    "p056",
+    "p002",
+    "p005",
+    "p008",
+    "p011",
+    "p014",
+    "p023",
+    "p026",
+    "p029",
+    "p017",
+    "p020",
+    "p032",
+    "p035",
+    "p038",
+    "p041"
+  ],
+  "broker": {
+    "name": "Danielle Aldrich",
+    "title": "Commercial Real Estate Advisor",
+    "phone": "(617) 429-9046",
+    "email": "daldrich@srcommercialre.com",
+    "role": "Contact for this offering",
+    "photo": "people/danielle-aldrich.webp"
+  },
+  "office": {
+    "name": "SR Commercial Realty",
+    "phone": "(413) 459-4535",
+    "web": "srcommercialre.com"
+  },
+  "shortDisclaimer": "Information deemed reliable but not guaranteed. Buyer/tenant must independently verify all information, including SF, zoning, financials, and lease terms. Subject to errors, omissions, prior sale/lease, or change without notice.",
+  "disclaimer": [
+    "All information is provided by the property owner, public records, and other sources deemed reliable, but is not guaranteed. This memorandum is for informational purposes only and may not be reproduced or distributed without permission. Availability, property details, and terms are subject to change without notice. Interested parties should independently verify all information, including square footage, zoning, financials, lease terms, and any other material facts. Showings must be arranged through SR Commercial Realty and may require written authorization. The owner reserves the right to decline showings at its sole discretion.",
+    "This memorandum may contain forecasts, projections, and other forward-looking statements based on current assumptions and information. These statements involve risks and uncertainties, and actual results may differ materially. No representation or warranty is made as to the accuracy or completeness of the information contained herein."
+  ],
+  "_sources": {
+    "om": "62 Providence Pike OM PDF (summary, highlights, building configuration, location, disclaimer, broker contact). Copy used word for word.",
+    "about": "SR Greenfield Center School proposal, page 2 (2017, approach, 2024 closed volume). Titles from the SR brand spec.",
+    "map": "OpenStreetMap via Overpass, fetched 2026-12-01; route from OSRM.",
+    "region": "State outlines: U.S. Census Bureau cartographic boundary file cb_2024_us_state_5m. Drive routes: OSRM public router (OpenStreetMap data), fetched 2026-12-01, no traffic; shown rounded to the nearest 5 minutes. Built by tools/make_region.py.",
+    "demographics": "U.S. Census Bureau ACS 2020-2024 5-year table files (B01003, B11001, B19025, B19013, B01002) and 2024 Gazetteer tracts, from www2.census.gov. Rings count tracts whose internal point is within 3, 5 and 10 miles. Built by tools/make_demographics.py.",
+    "storefront": "Callout titles and sentences are the OM highlights word for word; labels point at plaza features in SR photo p008.",
+    "outro": "BUYING? SELLING? LEASING? LET'S TALK is SR's own end-card line from its video branding.",
+    "flyer": "SR Suite D leasing flyer (Plaza Updated, 2026-10-02): 1,700 SF, space overview, key features, zoning HC, captions 'Open layout' and 'Storefront entry', retail note, marker note. Copied word for word.",
+    "mls": "MLSPIN #73573319 (2026-09-08): Suite D ±1,700 SF, zoning HC legal conforming, lot 10.22 acres, year established 1997 (public record), 1 story, remarks sentence.",
+    "interstate": "OM page \"Location overview\", map panel: \"I-395 / Exit 47 / Access via US 44 / Providence Pike\" and \"US 44 / Providence Pike / Established Putnam retail corridor\". Word for word.",
+    "thanks": "OM closing page (\"Thank you! ...\"), word for word.",
+    "broker-role": "OM cover and closing page name Danielle Aldrich as the contact. MLS #73573319 lists Jeremy Casey as listing agent and Danielle Aldrich as team member, so the page says \"Contact for this offering\", not \"listing broker\"."
+  },
+  "facts": [
+    [
+      "Address",
+      "62 Providence Pike, Putnam, CT 06260"
+    ],
+    [
+      "Property type",
+      "Retail / Commercial"
+    ],
+    [
+      "Suites available",
+      "Suite D and Suite I"
+    ],
+    [
+      "Suite D size",
+      "±1,700 SF"
+    ],
+    [
+      "Suite I size",
+      "Ask the broker"
+    ],
+    [
+      "Lease rate",
+      "$18/SF/year NNN"
+    ],
+    [
+      "Lease type",
+      "NNN"
+    ],
+    [
+      "Zoning",
+      "HC, legal conforming"
+    ],
+    [
+      "Site area",
+      "10.22 acres"
+    ],
+    [
+      "Year established",
+      "1997 (public record)"
+    ],
+    [
+      "Stories",
+      "1"
+    ],
+    [
+      "Parking",
+      "On-site"
+    ]
+  ],
+  "spaceOverview": "Approximately 1,700 SF of flexible retail or commercial space with direct storefront access, an open configuration and ample on-site parking. The suite is positioned within a newly renovated plaza on Providence Pike with convenient access to I-395.",
+  "features": [
+    "Newly Renovated Plaza",
+    "Flexible open retail / commercial layout",
+    "Direct storefront entry and broad glass frontage",
+    "Ample on-site customer and employee parking",
+    "Convenient access to Providence Pike and I-395",
+    "Permitted uses subject to zoning and approvals"
+  ],
+  "mlsRemarks": "Suite D offers a flexible layout suitable for a variety of retail and commercial uses, subject to zoning and permitted uses.",
+  "accessLine": "Convenient access from Providence Pike / Route 44.",
+  "captions": {
+    "p017": "Open layout",
+    "p023": "Storefront entry"
+  },
+  "retailNote": "Representative nearby and on-site brands; tenant mix may change.",
+  "markerNote": "Subject location marker is approximate",
+  "thanks": {
+    "title": "Thank you!",
+    "text": "Thank you for reviewing this offering memorandum. If you would like further information, please don’t hesitate to reach out."
+  },
+  "pages": {
+    "summary": {
+      "photos": [
+        "p043",
+        "p048"
+      ]
+    },
+    "highlights": {
+      "photo": "p049"
+    },
+    "details": {
+      "photo": "p054",
+      "source": "Suite D size, zoning, site area, year established and stories: SR Suite D flyer and MLS #73573319 (listed 9/8/2026). Everything else: SR’s offering memorandum."
+    },
+    "exterior": {
+      "second": "Newly renovated plaza",
+      "tiles": [
+        [
+          "p008",
+          0,
+          0,
+          960,
+          560,
+          "left"
+        ],
+        [
+          "p011",
+          966,
+          0,
+          634,
+          320,
+          "down"
+        ],
+        [
+          "p002",
+          0,
+          566,
+          316,
+          334,
+          "up"
+        ],
+        [
+          "p005",
+          322,
+          566,
+          316,
+          334,
+          "up"
+        ],
+        [
+          "p014",
+          644,
+          566,
+          316,
+          334,
+          "up"
+        ]
+      ]
+    },
+    "interior": {
+      "note": "Ask the broker which suite each photo shows. Select any photo to see it larger.",
+      "tiles": [
+        [
+          "p017",
+          0,
+          0,
+          560,
+          296,
+          "down"
+        ],
+        [
+          "p023",
+          566,
+          0,
+          470,
+          296,
+          "down"
+        ],
+        [
+          "p026",
+          1042,
+          0,
+          558,
+          296,
+          "right"
+        ],
+        [
+          "p029",
+          566,
+          302,
+          470,
+          296,
+          "up"
+        ],
+        [
+          "p020",
+          1042,
+          302,
+          558,
+          296,
+          "right"
+        ],
+        [
+          "p032",
+          0,
+          604,
+          400,
+          296,
+          "left"
+        ],
+        [
+          "p035",
+          406,
+          604,
+          394,
+          296,
+          "up"
+        ],
+        [
+          "p038",
+          806,
+          604,
+          394,
+          296,
+          "up"
+        ],
+        [
+          "p041",
+          1206,
+          604,
+          394,
+          296,
+          "right"
+        ]
+      ]
+    },
+    "demographics": {
+      "photo": "p053"
+    },
+    "back": {
+      "photo": "p050"
+    }
+  }
+}

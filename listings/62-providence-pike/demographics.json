@@ -1,0 +1,34 @@
+{
+  "source": "U.S. Census Bureau, American Community Survey 2020\u20132024 5-year estimates (tables B01003, B11001, B19025, B19013, B01002); 2024 Gazetteer tract internal points.",
+  "method": "Census tracts are counted inside a ring when their internal point lies within that straight-line distance of the property. Average household income is aggregate household income divided by households. All figures are survey estimates.",
+  "rings": [
+    {
+      "miles": 3,
+      "tracts": 3,
+      "population": 9292,
+      "households": 4166,
+      "avgHouseholdIncome": 85126
+    },
+    {
+      "miles": 5,
+      "tracts": 5,
+      "population": 18629,
+      "households": 8296,
+      "avgHouseholdIncome": 100761
+    },
+    {
+      "miles": 10,
+      "tracts": 23,
+      "population": 96099,
+      "households": 39053,
+      "avgHouseholdIncome": 108680
+    }
+  ],
+  "town": {
+    "name": "Putnam, CT",
+    "population": 9292,
+    "households": 4166,
+    "medianHouseholdIncome": 70561,
+    "medianAge": 43.7
+  }
+}
